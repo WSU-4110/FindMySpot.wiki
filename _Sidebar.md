@@ -1,5 +1,19 @@
 # Home
 [Home](https://github.com/WSU-4110/FindMySpot/wiki)
+
+# Sprint Plans 
+[Sprint 1]
+[Sprint 2]
+[Sprint 3] 
+
+# Backlogs for Sprints 
+[Backlog for Sprint 1]
+[Backlog for Sprint 2]
+[Backlog for Sprint 3]
+
+# Sprint Retrospect 
+[Retrospect]
+
 # Meeting Minutes
 [01/21/2026](https://github.com/WSU-4110/FindMySpot/wiki/01-21-2026)  
 [01/23/2026](https://github.com/WSU-4110/FindMySpot/wiki/01-23-2026)  
