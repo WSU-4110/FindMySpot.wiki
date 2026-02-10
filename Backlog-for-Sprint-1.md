@@ -21,7 +21,7 @@ Implement unique constraints to prevent duplicate spot assignments
 Set up database indexing for fast license plate lookups   
 Write migration scripts for database setup   
 
-# Objectives to continue 
+# Objectives to Continue 
 
 ## Manual Check-in Feature 
 Complete the manual check-in UI form (license plate, floor, spot inputs)   
