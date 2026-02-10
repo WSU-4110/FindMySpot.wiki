@@ -1,1 +1,1 @@
-*** Welcome to the FindMySpot wiki!
+Welcome to the FindMySpot wiki!
