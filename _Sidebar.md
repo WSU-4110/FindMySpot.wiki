@@ -2,7 +2,7 @@
 [Home](https://github.com/WSU-4110/FindMySpot/wiki)
 
 # Sprint Plans 
-[Sprint 1]
+[Sprint 1](https://github.com/WSU-4110/FindMySpot/wiki/Sprint-1)
 [Sprint 2]
 [Sprint 3] 
 
@@ -20,4 +20,4 @@
 [01/26/2026](https://github.com/WSU-4110/FindMySpot/wiki/01-26-2026)  
 [01/30/2026](https://github.com/WSU-4110/FindMySpot/wiki/01-30-2026)  
 [02/02/2026](https://github.com/WSU-4110/FindMySpot/wiki/02-02-2026)  
-[02/06/2026](https://github.com/WSU-4110/FindMySpot/wiki/02-06-2026)
+[02/06/2026](https://github.com/WSU-4110/FindMySpot/wiki/02-06-2026)  
