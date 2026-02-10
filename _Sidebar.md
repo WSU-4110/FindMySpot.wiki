@@ -3,8 +3,8 @@
 
 # Sprint Plans 
 [Sprint 1](https://github.com/WSU-4110/FindMySpot/wiki/Sprint-1)
-[Sprint 2]
-[Sprint 3] 
+[Sprint 2](https://github.com/WSU-4110/FindMySpot/wiki/Sprint-2)
+[Sprint 3](https://github.com/WSU-4110/FindMySpot/wiki/Sprint-3)
 
 # Backlogs for Sprints 
 [Backlog for Sprint 1]
