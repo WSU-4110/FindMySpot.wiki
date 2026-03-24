@@ -19,6 +19,7 @@ In addition to the README, the project includes configuration and setup files th
 * camera_config.json, which defines mappings between cameras, floors, and parking lots
 * Dependency files such as package.json and requirements.txt
 * Database migration scripts and setup tools
+
 The project is organized into clearly defined directories, including:
 * backend/ for API routes, controllers, and models
 * ai-service/ for detection and OCR processing
