@@ -190,10 +190,34 @@ and 2 per floor
 
 ## Start/Stop/Continue 
 
+### Start
+1. Adding auth middleware to all admin-only routes (/security/scan, /security/flags, /reports/usage)
+2. Auto-resolving OPEN security flags in ParkingSession.checkout() when a session ends
+3. Adding requestedHours to getUsageReport() response so callers know if data was capped
+4. Defaulting averageParkingDurationMinutes to 0 instead of null when no completed sessions exist
+5. Deleting fms_parking[plate] from localStorage on confirmed checkout success
+6. Adding 003_security_flags.sql to setup-database.ps1 so it runs as part of the standard setup
+7. Writing unit tests with Jest for parking.js model methods (create, checkout, locateVehicle)
+8. Using INTERVAL '1 hour' * $1 instead of ($1::text || 'hours')::interval for safer SQL
+9. Unifying the localStorage schema between root index.html and mobile-app into a single shared structure
+
+### Stop 
+1. Creating AUTHORIZATION_DATA_MISSING flags for every anonymous check-in — use a time threshold (e.g., parked > 2 hours) instead
+2. Returning 201 success from closeByExitDetection() when no session was actually closed — use 200 with sessionClosed: false
+3. Silently capping hours back without informing the caller
+4. Relying solely on location string keywords for EXIT detection — this is fragile for non-standard camera labels
+5. Leaving the security scan endpoint completely open without any authentication
+6. Keeping root index.html as a parallel interface with its own incompatible localStorage schema
 
 
-
-
+### Continue 
+1. Analytics report endpoint structure — comprehensive response with metrics, peak hours, and occupancy snapshot
+2. SecurityFlag.createIfMissing() deduplication pattern — prevents duplicate flags cleanly
+3. test_system.py integration test suite — run it after every major change
+4. Safe input bounding with Math.min/Math.max for query parameters
+5. Two-layer EXIT detection (eventType + location string) — good defense-in-depth, just needs better keywords
+6. README quality — installation instructions are thorough and cover all components
+7. Auto-checkout concept via setTimeout — correct approach, centralize the timer map in Sprint 2 fixes
 
 
 
