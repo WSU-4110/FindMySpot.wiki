@@ -1,5 +1,4 @@
-# How is the software designed? Is the architecture appropriate? Do the
-project follow any software design principle taught in the class?
+# How is the software designed? Is the architecture appropriate? Do the project follow any software design principle taught in the class?
 
 
 The software is designed using a multi-tier architecture consisting of a frontend, backend, and database layer. The frontend (mobile app) is responsible for handling user interactions such as viewing available parking spots, performing manual check-ins, and receiving notifications. The backend is implemented using a server (Node.js) that processes requests, handles business logic, and communicates with the database. The database stores user data, parking spot availability, and transaction details.
