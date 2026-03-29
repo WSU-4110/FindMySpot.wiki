@@ -26,5 +26,5 @@
 [software design](https://github.com/WSU-4110/FindMySpot/wiki/Software-Design)
 
 # Scrum Meetings
-[Scrum meeting]
+[Scrum meeting](https://github.com/WSU-4110/FindMySpot/wiki/Scrum-Meetings)
 
