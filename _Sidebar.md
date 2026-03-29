@@ -23,5 +23,8 @@
 [02/06/2026](https://github.com/WSU-4110/FindMySpot/wiki/02-06-2026)  
 
 # Software Design
-[software design] (https://github.com/WSU-4110/FindMySpot/wiki/Software-Design)
+[software design](https://github.com/WSU-4110/FindMySpot/wiki/Software-Design)
+
+# Scrum Meetings
+[Scrum meeting]
 
