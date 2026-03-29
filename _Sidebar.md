@@ -22,6 +22,6 @@
 [02/02/2026](https://github.com/WSU-4110/FindMySpot/wiki/02-02-2026)  
 [02/06/2026](https://github.com/WSU-4110/FindMySpot/wiki/02-06-2026)  
 
-#Software Design
-https://github.com/WSU-4110/FindMySpot/wiki/Software-Design
+# Software Design
+[software design] (https://github.com/WSU-4110/FindMySpot/wiki/Software-Design)
 
