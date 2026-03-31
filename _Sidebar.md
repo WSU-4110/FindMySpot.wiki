@@ -11,8 +11,7 @@
 [Backlog for Sprint 2](https://github.com/WSU-4110/FindMySpot/wiki/Backlog-for-Sprint-2)  
 [Backlog for Sprint 3](https://github.com/WSU-4110/FindMySpot/wiki/Backlog-for-Sprint-3)  
 
-# Sprint Retrospect 
-[Retrospect](https://github.com/WSU-4110/FindMySpot/wiki/Retrospect)  
+
 
 # Meeting Minutes
 [01/21/2026](https://github.com/WSU-4110/FindMySpot/wiki/01-21-2026)  
@@ -41,3 +40,6 @@
 # Scrum Meetings
 [Scrum meeting](https://github.com/WSU-4110/FindMySpot/wiki/Scrum-Meetings)
 
+
+# Sprint Retrospect 
+[Retrospect](https://github.com/WSU-4110/FindMySpot/wiki/Retrospect)  
