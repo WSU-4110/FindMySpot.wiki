@@ -1,32 +1,66 @@
-The FindMySpot project includes clear, structured, and comprehensive documentation that describes the system’s purpose, functionality, architecture, and setup process. This documentation ensures that the project is easy to understand, install, and maintain.
+The FindMySpot project includes two primary documentation files: README.md and INSTALLATION.md, which together provide a complete overview of the system’s purpose, functionality, contributors, and setup process.
 
-The project contains a detailed README.md file that provides:
-* A clear description of the application as an AI-powered parking management system
-* An overview of key features such as automatic license plate detection, vehicle search, manual check-in, notifications, and real-time occupancy tracking
-* A complete list of technologies used, including React Native, Node.js/Express, PostgreSQL, YOLO, OpenCV, OCR, and Redis
-* A description of the project structure and contributors
+## 1. README Documentation
 
-The documentation also includes step-by-step installation and setup instructions. These instructions cover:
-* Required dependencies (Node.js, Python, PostgreSQL, Redis)
-* Backend setup and dependency installation
-* AI service setup and required Python libraries
-* Database creation and migration
-* Environment variable configuration
-* Instructions for running both backend and frontend components
-These steps ensure that any user or developer can successfully install and run the system without confusion.
+The README.md serves as the main project overview and clearly communicates the system’s purpose and functionality.
 
-In addition to the README, the project includes configuration and setup files that support documentation, such as:
-* camera_config.json, which defines mappings between cameras, floors, and parking lots
-* Dependency files such as package.json and requirements.txt
-* Database migration scripts and setup tools
+It includes:
+- A detailed description of FindMySpot as an AI-powered parking management system that uses license plate recognition to locate vehicles
+- A comprehensive overview of system features, including:
+  - Automatic license plate detection
+  - Vehicle search and tracking
+  - Manual check-in functionality
+  - Notifications and parking history
+  - Real-time parking and occupancy features
+- A clear explanation of the system architecture, including:
+  - Node.js/Express backend
+  - PostgreSQL database
+  - Python-based computer vision pipeline (OpenCV + OCR)
+  - Frontend interface
+- A structured breakdown of the project directory and components
+- A full list of contributors involved in the project
 
-The project is organized into clearly defined directories, including:
-* backend/ for API routes, controllers, and models
-* ai-service/ for detection and OCR processing
-* mobile-app/ for frontend and user interface components
-* database/ for schema and migrations
+This allows readers to quickly understand the system’s purpose, functionality, and contributors.
 
-This structured organization improves readability and makes the system easier to navigate.
-The project also includes a functional frontend interface (index.html) that demonstrates how users interact with the system. The interface provides features such as vehicle search and manual check-in, and it connects directly to backend APIs. This not only enhances usability but also serves as practical documentation of system functionality and user workflows.
+## 2. Installation Documentation
 
-Overall, the documentation clearly communicates the system’s purpose, features, architecture, and setup process. It ensures that the project is accessible, maintainable, and easy to reproduce, meeting all documentation requirements.
+The INSTALLATION.md provides detailed, step-by-step instructions for setting up and running the system.
+
+It includes:
+- Required system dependencies:
+  - Node.js
+  - PostgreSQL
+  - Python
+- Database setup and migration execution
+- Backend configuration and environment variables
+- Installation of required dependencies (npm and pip)
+- Running the backend server
+- Setting up and running the AI detection pipeline
+- Serving and accessing the frontend interface
+- System testing and verification steps
+
+The guide also includes troubleshooting tips and a recommended startup workflow, ensuring users can successfully install and run the project.
+
+## 3. Supporting Configuration and Structure
+
+In addition to the primary documentation files, the repository includes supporting files that enhance clarity and usability:
+- `camera_config.json` for mapping cameras to parking locations
+- `package.json` and `requirements.txt` for dependency management
+- Database migration scripts for schema creation
+
+The project is organized into clearly defined directories:
+- `backend/` – API routes, controllers, and models
+- `ai-service/` – detection and OCR processing
+- `mobile-app/` – frontend interface
+- `database/` – schema and migrations
+
+This structured organization improves readability and makes the system easier to navigate and maintain.
+
+## 4. Usability and Practical Documentation
+
+The project includes a functional frontend interface that demonstrates real user workflows such as:
+- Vehicle search
+- Manual check-in
+- Viewing parking data
+
+This acts as practical, interactive documentation, helping users understand how the system behaves in real-world scenarios.
