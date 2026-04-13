@@ -9,9 +9,9 @@ Varun Kodikal
 Tristan Mejia  
 
 ## Tech Stack: 
-Frontend: React Native (iOS & Android)  
-Backend: Node.js/Express  
-Database: PostgreSQL  
-Al/ML: YOLO (for license plate detection)  
-OCR: Tesseract/ Custom model  
-Image Processing: OpenCV  
+Frontend: Web (HTML/CSS?JS) 
+Backend: Node.js/Express
+DB: PostgreSQL 
+Detection: YOLO 
+OCR: EasyOCR 
+Image Processing: OpenCV
