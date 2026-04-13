@@ -27,18 +27,18 @@ Documentation & Testing → Mirza
 Notifications & System Logic → Asmita
 
 ### Project Responsibilities Breakdown
-* * * Features → Asmita
-* * * Software Design → Jennifer
-* * * Unit Testing → Mirza
-* * * Code Review → Tristan
-* * * Coding Convention → Varun
-* * * Bug Management → Asmita, Tristan, Mirza, Varun
-* * * Documentation → Mirza
-* * * Product Backlogs → Tristan
-* * * Sprint Planning → Varun
-* * * Collaboration Tracking → Mirza
-* * * Scrum Meetings → Jennifer
-* * * Sprint Retrospective → Asmita
+* * Features → Asmita
+* * Software Design → Jennifer
+* * Unit Testing → Mirza
+* * Code Review → Tristan
+* * Coding Convention → Varun
+* * Bug Management → Asmita, Tristan, Mirza, Varun
+* * Documentation → Mirza
+* * Product Backlogs → Tristan
+* * Sprint Planning → Varun
+* * Collaboration Tracking → Mirza
+* * Scrum Meetings → Jennifer
+* * Sprint Retrospective → Asmita
 
 ### How Work Was Divided
 The team followed a structured workflow that allowed members to work both independently and collaboratively.
