@@ -19,12 +19,12 @@ Collaboration is also evident in the integration between system components. The 
 Additionally, the testing script demonstrates collaborative integration by validating workflows that span multiple components, including authentication, vehicle management, detection, and notifications. This confirms that all parts of the system were developed and integrated successfully as a team.
 
 ### Division of Work by System Components
-Frontend Development → Mirza, Tristan
-Backend Development → Varun, Tristan, Asmita
-Database & System Structure → Asmita, Jennifer, Varun, Tristan
-AI Integration → Jennifer
-Documentation & Testing → Mirza
-Notifications & System Logic → Asmita
+* Frontend Development → Mirza, Tristan
+* Backend Development → Varun, Tristan, Asmita
+* Database & System Structure → Asmita, Jennifer, Varun, Tristan
+* AI Integration → Jennifer
+* Documentation & Testing → Mirza
+* Notifications & System Logic → Asmita
 
 ### Project Responsibilities Breakdown
 * * Features → Asmita
