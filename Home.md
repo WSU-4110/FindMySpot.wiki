@@ -9,9 +9,9 @@ Varun Kodikal
 Tristan Mejia  
 
 ## Tech Stack: 
-Frontend: Web (HTML/CSS?JS) 
-Backend: Node.js/Express
-DB: PostgreSQL 
-Detection: YOLO 
-OCR: EasyOCR 
-Image Processing: OpenCV
+Frontend: Web (HTML/CSS?JS)   
+Backend: Node.js/Express  
+DB: PostgreSQL   
+Detection: YOLO   
+OCR: EasyOCR   
+Image Processing: OpenCV  
