@@ -14,5 +14,4 @@ Backend: Node.js/Express
 Database: PostgreSQL  
 Al/ML: YOLO (for license plate detection)  
 OCR: Tesseract/ Custom model  
-Caching: Radis  
 Image Processing: OpenCV  
