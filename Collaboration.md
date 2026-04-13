@@ -48,17 +48,17 @@ Parallel Development
 
 ### Assignment vs Project Work Split
 At various stages:
-* * Some members focused on group assignments
-* * Others continued working on the core project development
+** Some members focused on group assignments
+** Others continued working on the core project development
 After completing tasks:
-* * The team came together to review and revise each other’s work
+** The team came together to review and revise each other’s work
 
 ### Team-Based Revisions
 * Work was consistently shared among team members
 * Revisions were made collaboratively to:
-* * Improve quality
-* * Ensure consistency
-* * Align with project requirements
+** Improve quality
+** Ensure consistency
+** Align with project requirements
 
 ### Integration & Collaboration
 Although responsibilities were divided, all components were developed with integration in mind. Team members continuously communicated and coordinated to ensure that all parts of the system worked together smoothly.
